@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824605527314",
+    "project_id": "predict-play-9dfa1",
+    "storage_bucket": "predict-play-9dfa1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824605527314:android:35992028013c9eed82b7cb",
+        "android_client_info": {
+          "package_name": "com.example.predict_play"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2NZcnPD8BIM2MOmHbA8dbl8zPunuHlxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
